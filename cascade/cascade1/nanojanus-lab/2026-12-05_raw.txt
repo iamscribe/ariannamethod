@@ -1,0 +1,19 @@
+extended vocab: 2749 words (1984 hardcoded + 765 from BPE)
+Weights loaded from janus-src/weights/nanojanus.bin (PEN7 format)
+[nanojanus] resonance engine: 1984 words, BPE 2048, 8 layers, 7 heads, DIM=448, 19619280 params (19.6M)
+
+  ^11  seed             debt=0.00
+  ^10  harp             debt=0.00
+  ^9   census           debt=0.00
+  ^8   set              debt=0.00
+               * granite *                [ORIGIN]
+  v0   tions            debt=0.00
+  v1   psalm            debt=0.00
+  v2   tongs            debt=0.00
+  v3   garland          debt=0.00
+  v4   sap              debt=0.00
+  v5   icicle           debt=0.00
+  v6   com              debt=0.00
+  v7   par              debt=0.00
+
+drift=-5.57  diss=0.831  personal=0.000  debt=0.000  prophecy_acc=0.492  bpe=2048  words=1984  ext_vocab=2749  params=19619280  layers=8  trained=True
